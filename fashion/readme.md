@@ -29,5 +29,7 @@ merch (spectrogram bead or thread bracelets, cross stitch, canvas bags with prin
   
 🕶️ AR glasses: Raspberry Pi with 2 transparent screens + https://en.wikipedia.org/wiki/Adjustable-focus_eyeglasses  
   
+🎧 headphones holder or rim instead of earplugs  
+  
 railgun/acoustic  
 meditating Tux  
