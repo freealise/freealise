@@ -1,4 +1,4 @@
-- backlog in verse  
+- backlog in verse (about faith and money)  
   
 - research or law presented not as a paper or book but in interactive user-friendly media  
   
