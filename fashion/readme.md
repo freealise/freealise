@@ -27,7 +27,7 @@ merch (spectrogram bead or thread bracelets, cross stitch, canvas bags with prin
   
 🧕 long scarf on face, over ears and around neck  
   
-🎧 headphones holder or rim instead of earplugs  
+🙉 double side sticky tape in ears instead of earplugs  
   
 railgun/acoustic  
 meditating Tux  
