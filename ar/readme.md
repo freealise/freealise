@@ -1,0 +1,1 @@
+🕶️ AR glasses: ESP32 with 2 transparent screens + glasses frame without lenses + removable monocle or lornette + stereo camera and microphone  
