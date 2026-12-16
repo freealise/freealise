@@ -27,8 +27,6 @@ merch (spectrogram bead or thread bracelets, cross stitch, canvas bags with prin
   
 🧕 long scarf on face, over ears and around neck  
   
-🕶️ AR glasses: ESP32 with 2 transparent screens + transparent glasses frame without lenses + removable monocle or lornette  
-  
 🎧 headphones holder or rim instead of earplugs  
   
 railgun/acoustic  
