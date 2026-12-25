@@ -31,3 +31,7 @@ merch (spectrogram bead or thread bracelets, cross stitch, canvas bags with prin
   
 railgun/acoustic  
 meditating Tux  
+  
+sell merch in vending machine  
+https://wiki.amperka.ru/products:coin-acceptor-multi  
+  
