@@ -58,3 +58,6 @@ Progress chart: Competition against yourself yesterday.
 Stipend: Fraction of crypto awarded for completing lessons and activities, which determine your rank on the chart.  
   
 Testing: Simulation of international standard tests.  
+  
+-> EPUB3 (interactive ebook)  
+  
